@@ -13,7 +13,7 @@ export default function SmartZonesDashboard() {
   const [backendLogs, setBackendLogs] = useState("Waiting for backend command...");
   const [isLoading, setIsLoading] = useState(false);
 
-  // Backend API එකට Request යැවීම
+ 
   const triggerBackendShutdown = async (actionType, targetBuildings) => {
     setIsLoading(true);
     try {
@@ -65,7 +65,7 @@ export default function SmartZonesDashboard() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-        {/* Tree UI Panel */}
+       
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
           <div className="flex items-center justify-between mb-4 border-b border-slate-800 pb-4">
             <h2 className="text-lg font-bold flex items-center gap-2 text-blue-400">City: SmartCity360</h2>
@@ -130,7 +130,7 @@ export default function SmartZonesDashboard() {
           </div>
         </div>
 
-        {/* Backend Execution Logs */}
+      
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl flex flex-col h-[500px]">
           <h2 className="text-xl font-semibold mb-4 text-green-400 flex items-center gap-2">
             <Terminal size={20} /> Backend Composite Logs

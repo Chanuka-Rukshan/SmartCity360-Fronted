@@ -16,7 +16,7 @@ export default function CityPoliciesDashboard() {
     finalPolicyPass: true,
   });
 
-  // Debounced Policy Evaluation with Java Backend (prevents race conditions)
+
   useEffect(() => {
     let isCancelled = false;
     const timeoutId = setTimeout(async () => {
@@ -68,7 +68,7 @@ export default function CityPoliciesDashboard() {
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
-        {/* City Context Setup (Inputs) */}
+        
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-xl font-semibold flex items-center gap-2 text-blue-400">
@@ -78,7 +78,7 @@ export default function CityPoliciesDashboard() {
           </div>
 
           <div className="space-y-8">
-            {/* Noise Level Slider */}
+          
             <div className="bg-slate-950 p-5 rounded-lg border border-slate-800">
               <div className="flex justify-between items-center mb-4">
                 <label className="font-medium text-slate-300 flex items-center gap-2">
@@ -103,7 +103,7 @@ export default function CityPoliciesDashboard() {
               </div>
             </div>
 
-            {/* Parking Time Toggle */}
+            
             <div className="bg-slate-950 p-5 rounded-lg border border-slate-800">
               <div className="flex justify-between items-center">
                 <label className="font-medium text-slate-300 flex items-center gap-2">
@@ -123,7 +123,7 @@ export default function CityPoliciesDashboard() {
           </div>
         </div>
 
-        {/* Interpreter Engine Output from Backend */}
+       
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl flex flex-col">
           <h2 className="text-xl font-semibold mb-4 text-orange-400 flex items-center gap-2">
             <Code size={20} /> Java Backend Interpreter Evaluation

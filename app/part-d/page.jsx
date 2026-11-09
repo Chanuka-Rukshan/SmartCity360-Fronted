@@ -11,7 +11,7 @@ export default function StreetLightsDashboard() {
   const [stats, setStats] = useState({ totalLights: 0, sharedConfigs: 0, memorySaved: 0 });
   const [sampleLights, setSampleLights] = useState([]);
 
-  // Backend API එකට Request යැවීම (Flyweight Pattern)
+  
   const deployLights = async () => {
     setIsDeploying(true);
     setErrorMessage(null);
@@ -83,7 +83,7 @@ export default function StreetLightsDashboard() {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
 
-        {/* Memory Optimization Stats */}
+        
         <div className="lg:col-span-1 space-y-4">
           <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
             <h2 className="text-lg font-semibold mb-4 flex items-center gap-2 text-purple-400">
@@ -114,7 +114,7 @@ export default function StreetLightsDashboard() {
           </div>
         </div>
 
-        {/* Sample Lights Map/List */}
+      
         <div className="lg:col-span-2 bg-slate-900 border border-slate-800 p-6 rounded-xl flex flex-col h-125">
           <h2 className="text-xl font-semibold mb-4 text-orange-400 flex items-center gap-2">
             <MapPin size={20} /> Deployed Lights (Java Backend Sample)

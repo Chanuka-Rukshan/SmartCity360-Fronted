@@ -11,7 +11,7 @@ export default function DataSecurityDashboard() {
   const [outputResult, setOutputResult] = useState("Energy_Usage: 450kWh");
   const [isLoading, setIsLoading] = useState(false);
 
-  // Backend API ekata request eka yawana function eka
+  
   const handleToggle = async (enc, auth, comp) => {
     setIsLoading(true);
     try {
@@ -40,7 +40,7 @@ export default function DataSecurityDashboard() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-        {/* Decorator Control Panel */}
+      
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl">
           <h2 className="text-xl font-semibold mb-6 flex items-center gap-2 text-blue-400">
             <Activity size={20} /> Security Layers (Decorators)
@@ -100,7 +100,7 @@ export default function DataSecurityDashboard() {
           </div>
         </div>
 
-        {/* Live Output Display from Java Backend */}
+        
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl flex flex-col">
           <div className="flex items-center justify-between mb-6">
             <h2 className="text-xl font-semibold text-green-400">Live Java Backend Output</h2>

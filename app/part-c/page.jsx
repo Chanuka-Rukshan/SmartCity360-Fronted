@@ -10,7 +10,7 @@ export default function ComplaintsDashboard() {
   const [logs, setLogs] = useState([]);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  // Backend API එකට Request යැවීම
+  
   const handleSubmit = async (e) => {
     e.preventDefault();
     const cleanDesc = description.trim();
@@ -24,7 +24,7 @@ export default function ComplaintsDashboard() {
       );
       const data = await response.json();
       if (data.status === 'success') {
-        // Backend එකෙන් ආපු logs ටික උඩින්ම එකතු කිරීම
+        
         setLogs(prevLogs => [...data.logs, ...prevLogs]);
         setDescription('');
       } else {
@@ -45,7 +45,7 @@ export default function ComplaintsDashboard() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 
-        {/* Complaint Submission Form */}
+       
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl h-fit">
           <h2 className="text-xl font-semibold mb-6 flex items-center gap-2 text-orange-400">
             <AlertTriangle size={20} /> Submit New Complaint
@@ -107,7 +107,6 @@ export default function ComplaintsDashboard() {
           </div>
         </div>
 
-        {/* Action Logs (Activity Feed from Backend) */}
         <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl flex flex-col h-125">
           <h2 className="text-xl font-semibold mb-4 text-blue-400 flex items-center gap-2">
             <User size={20} /> Backend Escalation Logs
